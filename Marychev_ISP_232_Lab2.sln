@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Marychev_ISP_232_Lab2", "Marychev_ISP_232_Lab2.csproj", "{5C4D9C50-044A-4083-A9E5-DE11BC1296D6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Marychev_ISP-232_Lab2(2)", "..\Marychev_ISP-232_Lab2(2)\Marychev_ISP-232_Lab2(2).csproj", "{C709973F-8A27-433D-A4E5-7A5D1F670422}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C4D9C50-044A-4083-A9E5-DE11BC1296D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C4D9C50-044A-4083-A9E5-DE11BC1296D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C4D9C50-044A-4083-A9E5-DE11BC1296D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C4D9C50-044A-4083-A9E5-DE11BC1296D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C709973F-8A27-433D-A4E5-7A5D1F670422}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C709973F-8A27-433D-A4E5-7A5D1F670422}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C709973F-8A27-433D-A4E5-7A5D1F670422}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C709973F-8A27-433D-A4E5-7A5D1F670422}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C61EBF2B-E360-4D16-8585-B6254C34F41D}
+	EndGlobalSection
+EndGlobal
